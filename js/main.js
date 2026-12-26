@@ -6,7 +6,7 @@
   const groomName = couple.groomFirstName || "Đức Phương";
   const brideName = couple.brideFirstName || "Khánh Huyền";
   const coupleNames = `${brideName} & ${groomName}`;
-  const fallbackWeddingDateISO = "2027-01-15T11:00:00+07:00";
+  const fallbackWeddingDateISO = "2027-01-15T10:30:00+07:00";
   const configuredWeddingDate = new Date(CFG.schedule?.weddingDateISO || fallbackWeddingDateISO);
   const weddingDate = Number.isNaN(configuredWeddingDate.getTime())
     ? new Date(fallbackWeddingDateISO)
@@ -43,8 +43,8 @@
     return match ? `${match[3]} tháng ${match[2]} năm ${match[1]}` : "";
   }
 
-  const defaultPartyHour = parseClockPart(CFG.schedule?.partyHour, 11, 23);
-  const defaultPartyMinute = parseClockPart(CFG.schedule?.partyMinute, 0, 59);
+  const defaultPartyHour = parseClockPart(CFG.schedule?.partyHour, 10, 23);
+  const defaultPartyMinute = parseClockPart(CFG.schedule?.partyMinute, 30, 59);
 
   // =========================================================
   // 1. PERSONALIZE FROM URL PARAMS (?guest=..., ?h=..., ?m=...)

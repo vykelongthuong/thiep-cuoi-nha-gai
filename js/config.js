@@ -114,7 +114,7 @@ window.WEDDING_CONFIG = {
 
   schedule: {
     // Ngày cưới chính Nhà Gái (định dạng ISO dùng cho bộ đếm ngược)
-    weddingDateISO: "2027-01-15T11:00:00+07:00",
+    weddingDateISO: "2027-01-15T10:30:00+07:00",
     lunarDate: "Nhằm ngày 08 tháng 12 năm Bính Ngọ",
 
     // Giờ cử hành Lễ Đính Hôn & Lễ Vu Quy tại tư gia Nhà Gái
@@ -122,8 +122,8 @@ window.WEDDING_CONFIG = {
     ceremonyLocation: "Tư gia nhà gái · Đức Quang, Hà Tĩnh",
 
     // Giờ đón khách & khai tiệc tại Hôn Trường (chỉnh lại giờ thực tế tại đây)
-    partyHour: "11",
-    partyMinute: "00",
+    partyHour: "10",
+    partyMinute: "30",
 
     // Mốc Lễ Tân Hôn Nhà Trai
     groomCeremonyDateISO: "2027-01-17",
