@@ -119,7 +119,7 @@ window.WEDDING_CONFIG = {
 
     // Giờ cử hành Lễ Đính Hôn & Lễ Vu Quy tại tư gia Nhà Gái
     ceremonyTime: "09 giờ 00 phút",
-    ceremonyLocation: "Tư gia Nhà Gái · Đức Quang, Hà Tĩnh",
+    ceremonyLocation: "Tư gia nhà gái · Đức Quang, Hà Tĩnh",
 
     // Giờ đón khách & khai tiệc tại Hôn Trường (chỉnh lại giờ thực tế tại đây)
     partyHour: "11",
