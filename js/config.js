@@ -144,9 +144,9 @@ window.WEDDING_CONFIG = {
     addressLine2: "",
     shortLocation: "Đức Quang · Hà Tĩnh",
     mapsUrl:
-      "https://www.google.com/maps/search/?api=1&query=Gi%C3%A1o+h%E1%BB%8D+H%E1%BA%A1+T%E1%BB%A9+%C4%90%E1%BB%A9c+Quang+H%C3%A0+T%C4%A9nh",
+      "https://www.google.com/maps/search/?api=1&query=18.532778868727004,105.6182922117492",
     mapsEmbedUrl:
-      "https://maps.google.com/maps?q=Gi%C3%A1o+h%E1%BB%8D+H%E1%BA%A1+T%E1%BB%A9,+%C4%90%E1%BB%A9c+Quang,+H%C3%A0+T%C4%A9nh&t=&z=16&ie=UTF8&iwloc=&output=embed",
+      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5029.108595853646!2d105.6182922117492!3d18.532778868727004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3139c97dd6b3b4eb%3A0x6339db9941a06d21!2zTmjDoCB0aOG7nSBnacOhbyBo4buNIEjhuqEgVOG7qSAtIEvhursgVMO5bmc!5e1!3m2!1svi!2s!4v1798356104864!5m2!1svi!2s",
   },
 
   music: {
